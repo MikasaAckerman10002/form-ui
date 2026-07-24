@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Student Skill Evaluator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Student Skill Evaluation</h1>
+
+<form id="studentForm">
+
+<label>Name</label>
+
+<input
+type="text"
+id="name"
+required>
+
+<label>Age</label>
+
+<input
+type="number"
+id="age"
+required>
+
+<label>Primary Skill</label>
+
+<select id="skill">
+
+<option>Python</option>
+<option>Java</option>
+<option>Machine Learning</option>
+<option>Cloud</option>
+<option>Web Development</option>
+
+</select>
+
+<label>Years of Experience</label>
+
+<input
+type="number"
+id="experience"
+required>
+
+<button type="submit">
+Evaluate
+</button>
+
+</form>
+
+<div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
